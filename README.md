@@ -1,0 +1,1 @@
+This repository contains the code and data for a Shiny app that generates a web dashboard to explore certain key metrics from the IPEDS data system maintained by the U.S. Department of education. The data was pulled in October, 2025.
